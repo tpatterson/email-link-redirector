@@ -1,0 +1,7 @@
+<!doctype html><meta charset="utf-8">
+<script>
+  // Redirect to the URL in ?u=... (URL-encoded)
+  const u = new URL(location).searchParams.get("u");
+  if (u) location.replace(decodeURIComponent(u));
+</script>
+<noscript>Enable JavaScript to continue.</noscript>
